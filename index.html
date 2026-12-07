@@ -3465,9 +3465,11 @@ const PARTNER_CATS = [
   document.addEventListener('click', function(e){
     if (e.target.closest('[data-lang-btn]')){
       closeCard();
-      toggleLabel.textContent = (lang() === 'ar') ? 'الملاحظات' : 'Annotations';
-      if (on) renderSummary();
-      later();
+      setTimeout(function(){
+        toggleLabel.textContent = (lang() === 'ar') ? 'الملاحظات' : 'Annotations';
+        if (on) renderSummary();
+        later();
+      }, 40);
     }
   }, true);
   window.addEventListener('load', function(){ if (on) { renderSummary(); summary.hidden = false; later(); } });
