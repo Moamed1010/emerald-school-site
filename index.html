@@ -3463,7 +3463,12 @@ const PARTNER_CATS = [
   window.addEventListener('hashchange', function(){ closeCard(); later(); });
   window.addEventListener('resize', function(){ closeCard(); later(); });
   document.addEventListener('click', function(e){
-    if (e.target.closest('[data-lang-btn]')){ closeCard(); if (on) renderSummary(); later(); }
+    if (e.target.closest('[data-lang-btn]')){
+      closeCard();
+      toggleLabel.textContent = (lang() === 'ar') ? 'الملاحظات' : 'Annotations';
+      if (on) renderSummary();
+      later();
+    }
   }, true);
   window.addEventListener('load', function(){ if (on) { renderSummary(); summary.hidden = false; later(); } });
   if (on) { renderSummary(); summary.hidden = false; setTimeout(place, 200); }
