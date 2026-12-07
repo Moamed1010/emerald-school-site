@@ -512,13 +512,68 @@ details.faq .faq__body{ padding-block:0 18px; font-size:.92rem; color:var(--ink-
     </a>
 
     <nav class="nav" aria-label="Primary">
-      <a href="#/about" data-nav="about" data-en="About" data-ar="عن إميرالد">About</a>
-      <a href="#/projects" data-nav="projects" data-en="Schools &amp; projects" data-ar="المدارس والمشروعات">Schools &amp; projects</a>
-      <a href="#/parents" data-nav="parents" data-en="Parents" data-ar="أولياء الأمور">Parents</a>
-      <a href="#/partners" data-nav="partners" data-en="Partners" data-ar="الشركاء">Partners</a>
-      <a href="#/careers" data-nav="careers" data-en="Careers" data-ar="الوظائف">Careers</a>
-      <a href="#/news" data-nav="news" data-en="News" data-ar="الأخبار">News</a>
-      <a href="#/contact" data-nav="contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+    <div class="navitem">
+      <a class="navlink" href="#/about" data-nav="about" data-menu-btn aria-expanded="false" aria-haspopup="true" aria-controls="nm-about">About</a>
+      <div class="navmenu" id="nm-about" hidden aria-label="About">
+          <a href="#/about" class="navmenu__all">About Emerald</a>
+          <a href="#/projects">Schools &amp; projects</a>
+          <a href="#/partners">Our partners</a>
+          <a href="#/news">News &amp; media</a>
+      </div>
+    </div>
+    <div class="navitem">
+      <a class="navlink" href="#/projects" data-nav="projects" data-menu-btn aria-expanded="false" aria-haspopup="true" aria-controls="nm-projects">Schools &amp; projects</a>
+      <div class="navmenu" id="nm-projects" hidden aria-label="Schools &amp; projects">
+          <a href="#/projects" class="navmenu__all">All programmes</a>
+          <a href="#/project/ejs">Egyptian Japanese Schools</a>
+          <a href="#/project/ips">Official International Schools</a>
+          <a href="#/project/ipl">Integrated Language Schools</a>
+          <a href="#/project/egs">Egyptian German Schools</a>
+          <a href="#/schools">School directory</a>
+      </div>
+    </div>
+    <div class="navitem">
+      <a class="navlink" href="#/parents" data-nav="parents" data-menu-btn aria-expanded="false" aria-haspopup="true" aria-controls="nm-parents">Parents</a>
+      <div class="navmenu" id="nm-parents" hidden aria-label="Parents">
+          <a href="#/parents" class="navmenu__all">For parents</a>
+          <a href="#/admissions">Admissions and key dates</a>
+          <a href="#/parents#fees">Fees</a>
+          <a href="#/parents#calendar">School calendar</a>
+          <a href="#/parents#questions">Questions families ask</a>
+          <a href="#/parents#transport">Transport and uniform</a>
+      </div>
+    </div>
+    <div class="navitem">
+      <a class="navlink" href="#/partners" data-nav="partners" data-menu-btn aria-expanded="false" aria-haspopup="true" aria-controls="nm-partners">Partners</a>
+      <div class="navmenu" id="nm-partners" hidden aria-label="Partners">
+          <a href="#/partners" class="navmenu__all">Our partners</a>
+          <a href="#/partners#enquiry">Business enquiry</a>
+      </div>
+    </div>
+    <div class="navitem">
+      <a class="navlink" href="#/careers" data-nav="careers" data-menu-btn aria-expanded="false" aria-haspopup="true" aria-controls="nm-careers">Careers</a>
+      <div class="navmenu" id="nm-careers" hidden aria-label="Careers">
+          <a href="#/careers" class="navmenu__all">Open positions</a>
+          <a href="#/careers#talent">Talent pool</a>
+          <a href="#/portals">Staff portal</a>
+      </div>
+    </div>
+    <div class="navitem">
+      <a class="navlink" href="#/news" data-nav="news" data-menu-btn aria-expanded="false" aria-haspopup="true" aria-controls="nm-news">News</a>
+      <div class="navmenu" id="nm-news" hidden aria-label="News">
+          <a href="#/news" class="navmenu__all">Latest news</a>
+          <a href="#/contact">Media enquiries</a>
+      </div>
+    </div>
+    <div class="navitem">
+      <a class="navlink" href="#/contact" data-nav="contact" data-menu-btn aria-expanded="false" aria-haspopup="true" aria-controls="nm-contact">Contact</a>
+      <div class="navmenu" id="nm-contact" hidden aria-label="Contact">
+          <a href="#/contact" class="navmenu__all">Contact us</a>
+          <a href="#/contact#families">Families and admissions</a>
+          <a href="#/contact#business">Business and partnerships</a>
+          <a href="#/contact#office">Head office</a>
+      </div>
+    </div>
     </nav>
 
     <div class="masthead__actions">
@@ -1293,25 +1348,25 @@ details.faq .faq__body{ padding-block:0 18px; font-size:.92rem; color:var(--ink-
         <p data-en="The four steps, the annual cycle and the form that reaches your school's admissions team." data-ar="الخطوات الأربع والدورة السنوية والنموذج الذي يصل إلى فريق القبول في مدرستك.">The four steps, the annual cycle and the form.</p>
         <span class="card__foot arrowlink"><span data-en="Open admissions" data-ar="افتح القبول">Open admissions</span><span class="ar" aria-hidden="true">&#8594;</span></span>
       </a>
-      <a class="card card--link" href="#/admissions">
+      <a class="card card--link" id="fees" href="#/admissions">
         <p class="card__tag" data-en="Fees" data-ar="المصروفات">Fees</p>
         <h3 data-en="How fees are set and what they cover" data-ar="كيف تُحدَّد المصروفات وما تغطيه">How fees are set and what they cover</h3>
         <p data-en="Fees are set per school, stage and programme. Request your school's fee sheet and receive the figures in writing." data-ar="تُحدَّد المصروفات لكل مدرسة ومرحلة ومشروع. اطلب بيان مصروفات مدرستك واحصل على الأرقام كتابةً.">Fees are set per school, stage and programme.</p>
         <span class="card__foot arrowlink"><span data-en="Fees and payments" data-ar="المصروفات والسداد">Fees and payments</span><span class="ar" aria-hidden="true">&#8594;</span></span>
       </a>
-      <a class="card card--link" href="#/portals">
+      <a class="card card--link" id="calendar" href="#/portals">
         <p class="card__tag" data-en="Calendar" data-ar="التقويم">Calendar</p>
         <h3 data-en="The school year at a glance" data-ar="العام الدراسي في لمحة">The school year at a glance</h3>
         <p data-en="Term dates, assessment windows and family events are published in the family portal and confirmed by your school." data-ar="تُنشر مواعيد الفصول ونوافذ التقييم وفعاليات الأسر في بوابة الأسرة وتؤكدها مدرستك.">Term dates and assessment windows are published in the family portal.</p>
         <span class="card__foot arrowlink"><span data-en="Family portal" data-ar="بوابة الأسرة">Family portal</span><span class="ar" aria-hidden="true">&#8594;</span></span>
       </a>
-      <a class="card card--link" href="#/contact">
+      <a class="card card--link" id="transport" href="#/contact">
         <p class="card__tag" data-en="Transport &amp; uniform" data-ar="النقل والزي">Transport &amp; uniform</p>
         <h3 data-en="Routes, timings and the uniform set" data-ar="الخطوط والمواعيد وطقم الزي">Routes, timings and the uniform set</h3>
         <p data-en="Bus routes are priced by area and confirmed by each school. The uniform set is listed separately from tuition." data-ar="تُسعَّر خطوط الأتوبيس حسب المنطقة وتؤكدها كل مدرسة. ويُعرض طقم الزي منفصلًا عن المصروفات.">Bus routes are priced by area and confirmed by each school.</p>
         <span class="card__foot arrowlink"><span data-en="Ask your school" data-ar="اسأل مدرستك">Ask your school</span><span class="ar" aria-hidden="true">&#8594;</span></span>
       </a>
-      <a class="card card--link" href="#questions">
+      <a class="card card--link" href="#/parents#questions">
         <p class="card__tag" data-en="Questions" data-ar="الأسئلة">Questions</p>
         <h3 data-en="Answers to the common questions" data-ar="إجابات الأسئلة الشائعة">Answers to the common questions</h3>
         <p data-en="Curriculum, language support, assessment, transfers and how to reach the right person." data-ar="المنهج ودعم اللغة والتقييم والانتقال وكيفية الوصول إلى الشخص المناسب.">Curriculum, language support, assessment, transfers.</p>
@@ -2156,8 +2211,7 @@ const PROJECTS = {
     ],
     stages:{en:"Kindergarten, Primary, Preparatory", ar:"رياض الأطفال، الابتدائية، الإعدادية"},
     admissions:{en:"KG1 applications open in January. Places in later years depend on vacancies and are confirmed by the school.",
-                ar:"يُفتح التقديم لمرحلة KG1 في يناير. أما أماكن الصفوف الأعلى فتعتمد على الشواغر وتؤكدها المدرسة."},
-    points:[
+                ar:"يُفتح التقديم لمرحلة KG1 في يناير. أما أماكن الصفوف الأعلى فتعتمد على الشواغر وتؤكدها المدرسة."},    points:[
       {en:"An international curriculum at accessible fees.", ar:"منهج دولي بمصروفات مناسبة."},
       {en:"A published application window each January.", ar:"نافذة تقديم منشورة كل يناير."},
       {en:"Run with the Ministry of Education and FISE.", ar:"تُدار مع وزارة التربية والتعليم وFISE."}
@@ -2188,7 +2242,8 @@ const PROJECTS = {
     code:"egs", accent:"acc-egs", bar:"accbar-egs", count:2, since:"2024",
     name:{en:"Egyptian German Schools", ar:"المدارس المصرية الألمانية"},
     tag:{en:"Programme · German", ar:"مشروع · ألماني"},
-    lead:{en:"German language and applied learning within the Egyptian education system.",          ar:"اللغة الألمانية والتعلّم التطبيقي داخل منظومة التعليم المصرية."},
+    lead:{en:"German language and applied learning within the Egyptian education system.",
+          ar:"اللغة الألمانية والتعلّم التطبيقي داخل منظومة التعليم المصرية."},
     about:[
       {en:"The Egyptian German Schools bring the German approach to Egyptian classrooms: German language from the first years, applied and technical learning, and a strong emphasis on vocational orientation.",
        ar:"تنقل المدارس المصرية الألمانية النهج الألماني إلى الفصول المصرية: اللغة الألمانية من السنوات الأولى، والتعلّم التطبيقي والتقني، وتركيز واضح على التوجيه المهني."},
@@ -2502,7 +2557,7 @@ const PARTNER_CATS = [
   function parse(){
     const raw = (location.hash || "").replace(/^#\/?/, "");
     const qi = raw.indexOf("?");
-    const path = decodeURIComponent(qi >= 0 ? raw.slice(0, qi) : raw);
+    const path = decodeURIComponent(qi >= 0 ? raw.slice(0, qi) : raw).split("#")[0];
     const params = new URLSearchParams(qi >= 0 ? raw.slice(qi + 1) : "");
     return { path: path.replace(/\/+$/, ""), params };
   }
@@ -3296,7 +3351,13 @@ const PARTNER_CATS = [
     { n:28, p:['home','schools','admissions','contact','careers'], pg:['Keyboard and reading','لوحة المفاتيح والقراءة'], s:'!header .masthead__actions, !header',
       en:['Keyboard and contrast','A skip link, visible focus, 44px targets and AA contrast on every control.','Accessibility review points'],
       ar:['لوحة المفاتيح والتباين','رابط تجاوز، وتركيز مرئي، وأهداف لمس 44 بكسل، وتباين AA في كل عنصر تحكم.','متطلبات إتاحة الوصول'] }
-  ];
+,
+    { n:29, p:['home','about','schools','admissions','parents','partners','careers','news','contact','projects','project/*'], pg:['Header menus','قوائم الرأس'], s:'!header .nav',
+      en:['Menus that open on hover','Hovering a top-level item opens what is inside it after a short intent delay, so the menu does not flicker. Clicking the item still goes to the section; the menu is a second route, not a replacement. On a keyboard the trigger opens it on focus, arrows move, Escape closes. On a touch screen a tap opens the menu instead of navigating, and its first entry is the section page itself.','Hover menus that keep every route'],
+      ar:['قوائم تُفتح بالمرور','المرور على عنصر رئيسي يفتح ما بداخله بعد تأخير قصير لمنع الوميض. والنقر على العنصر يظل ينقلك إلى القسم، فالقائمة طريق إضافي لا بديل. بلوحة المفاتيح يفتحها التركيز، والأسهم تتنقل، وEscape يغلق. وعلى شاشة اللمس تفتح اللمسة القائمة بدل الانتقال، وأول عنصر فيها هو صفحة القسم.','قوائم مرور تحفظ كل المسارات'] },
+    { n:30, p:['home','about','schools','admissions','parents','partners','careers','news','contact','projects','project/*'], pg:['Loading sequence','شاشة التحميل'], s:'!header',
+      en:['The edge-on swap','The emblem turns on its vertical axis in real perspective. At the frame where it is edge-on the front face is invisible, and that is exactly where the partner emblem takes over, so the swap is never seen. It runs once per session, any click or key skips it, and it does not run at all under reduced motion.','Brand sequence with an invisible swap'],
+      ar:['التبديل عند الحرف','يدور الشعار حول محوره الرأسي بمنظور حقيقي. وعند الإطار الذي يصبح فيه حرفًا لا يُرى الوجه الأمامي، وهناك بالضبط يحل شعار الشريك مكانه، فلا يُرى التبديل أبدًا. يعمل مرة واحدة في الجلسة، وأي نقرة أو مفتاح يتخطاه، ولا يعمل إطلاقًا مع تقليل الحركة.','شاشة علامة بتبديل غير مرئي'] }  ];
 
   var layer = document.getElementById('noteLayer');
   var toggle = document.getElementById('noteToggle');
@@ -3475,6 +3536,236 @@ const PARTNER_CATS = [
   window.addEventListener('load', function(){ if (on) { renderSummary(); summary.hidden = false; later(); } });
   if (on) { renderSummary(); summary.hidden = false; setTimeout(place, 200); }
   setTimeout(function(){ if (on) place(); }, 600);
+})();
+</script>
+
+<style>
+/* ---------- loading sequence ---------- */
+.boot{ position:fixed; inset:0; z-index:200; background:#F5F0E6; display:grid; place-items:center;
+  transition:opacity .32s ease, visibility .32s ease; }
+.boot.is-done{ opacity:0; visibility:hidden; pointer-events:none; }
+.boot__stage{ perspective:760px; width:132px; height:132px; display:grid; place-items:center; }
+.boot__coin{ position:relative; width:112px; height:112px; transform-style:preserve-3d;
+  animation:bootspin 2000ms cubic-bezier(.45,.05,.25,1) forwards; }
+@keyframes bootspin{
+  0%{ transform:rotateY(0deg); }
+  44%{ transform:rotateY(90deg); }
+  50%{ transform:rotateY(90deg); }
+  94%{ transform:rotateY(180deg); }
+  100%{ transform:rotateY(180deg); }
+}
+.boot__face{ position:absolute; inset:0; display:grid; place-items:center; backface-visibility:hidden; -webkit-backface-visibility:hidden; }
+.boot__face--back{ transform:rotateY(180deg); }
+.boot__face svg{ width:112px; height:112px; display:block; }
+.boot__word{ margin-top:34px; font:600 1.02rem/1 var(--sans, system-ui, sans-serif); letter-spacing:.46em;
+  text-indent:.46em; color:var(--green-900); opacity:0; animation:bootword 700ms 520ms ease forwards; }
+@keyframes bootword{ to{ opacity:1; } }
+.boot__bar{ margin-top:22px; width:186px; height:2px; background:rgba(14,59,46,.14); overflow:hidden; }
+.boot__bar span{ display:block; height:100%; width:0; background:var(--green-700); animation:bootbar 1800ms 120ms cubic-bezier(.3,0,.2,1) forwards; }
+@keyframes bootbar{ to{ width:100%; } }
+.boot__skip{ position:absolute; bottom:26px; inset-inline-start:50%; transform:translateX(-50%);
+  font:500 .68rem/1 var(--sans, system-ui, sans-serif); letter-spacing:.14em; text-transform:uppercase; color:var(--ink-mute); }
+body.boot-open{ overflow:hidden; }
+@media (prefers-reduced-motion: reduce){ .boot{ display:none !important; } }
+
+/* ---------- nav menus ---------- */
+.navitem{ position:relative; display:flex; align-items:center; }
+.navmenu{ position:absolute; top:100%; inset-inline-start:-10px; z-index:60; min-width:236px;
+  background:var(--paper); border:1px solid var(--line); box-shadow:0 16px 40px rgba(8,38,29,.14);
+  padding:8px; display:grid; gap:1px; }
+.navmenu[hidden]{ display:none; }
+.navmenu a{ display:block; padding:9px 12px; min-height:44px; font-size:.9rem; color:var(--ink-soft); box-shadow:none !important; }
+.navmenu a:hover, .navmenu a:focus-visible{ background:rgba(14,59,46,.06); color:var(--green-800); }
+.navmenu a[aria-current="page"]{ color:var(--green-800); font-weight:600; }
+.navmenu__all{ border-bottom:1px solid var(--line); margin-bottom:4px; font-weight:600; color:var(--green-800) !important; }
+
+/* ---------- motion ---------- */
+.masthead{ transition:box-shadow .25s ease; }
+.masthead.is-stuck{ box-shadow:0 10px 30px rgba(8,38,29,.10); }
+.rv{ opacity:0; transition:opacity .5s ease; }
+.rv.is-in{ opacity:1; }
+.card, .btn, .chip, .school-card{ transition:background-color .18s ease, border-color .18s ease, color .18s ease, transform .18s ease; }
+.card:hover{ border-color:var(--line-strong); }
+.btn:hover{ transform:translateY(-1px); }
+@media (prefers-reduced-motion: reduce){
+  .rv{ opacity:1 !important; transition:none !important; }
+  .card, .btn, .chip, .school-card{ transition:none !important; }
+  .btn:hover{ transform:none; }
+}
+</style>
+
+<div class="boot" id="boot" aria-hidden="true">
+  <div>
+    <div class="boot__stage">
+      <div class="boot__coin">
+        <div class="boot__face boot__face--front">
+          <svg viewBox="0 0 120 120" role="presentation">
+            <path d="M60 8l44 26v52L60 112 16 86V34z" fill="none" stroke="#0E3B2E" stroke-width="2.4"/>
+            <path d="M60 32l24 14v28L60 88 36 74V46z" fill="#0E3B2E"/>
+            <path d="M60 44l13 8v16l-13 8-13-8V52z" fill="#F5F0E6"/>
+          </svg>
+        </div>
+        <div class="boot__face boot__face--back" id="bootPartner"></div>
+      </div>
+    </div>
+    <div class="boot__word">EMERALD</div>
+    <div class="boot__bar"><span></span></div>
+  </div>
+  <div class="boot__skip" data-en="Click or press any key to skip" data-ar="اضغط أو اضغط أي مفتاح للتخطي">Click or press any key to skip</div>
+</div>
+
+<script>
+(function(){
+  var boot = document.getElementById('boot');
+  if (!boot) return;
+  var reduce = false;
+  try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch(e){}
+  var seen = false;
+  try { seen = sessionStorage.getItem('em_boot') === '1'; } catch(e){}
+  if (reduce || seen){ boot.parentNode.removeChild(boot); return; }
+  try { sessionStorage.setItem('em_boot','1'); } catch(e){}
+  document.body.classList.add('boot-open');
+
+  var partners = [
+    '<svg viewBox="0 0 120 120"><path d="M60 8l44 26v52L60 112 16 86V34z" fill="none" stroke="#0E3B2E" stroke-width="2.4"/><circle cx="60" cy="60" r="26" fill="#B23A31"/><rect x="58" y="30" width="4" height="60" fill="none"/></svg>',
+    '<svg viewBox="0 0 120 120"><path d="M60 8l44 26v52L60 112 16 86V34z" fill="none" stroke="#0E3B2E" stroke-width="2.4"/><rect x="38" y="34" width="44" height="15" fill="#1C1C1C"/><rect x="38" y="49" width="44" height="15" fill="#B23A31"/><rect x="38" y="64" width="44" height="15" fill="#C9A227"/></svg>',
+    '<svg viewBox="0 0 120 120"><path d="M60 8l44 26v52L60 112 16 86V34z" fill="none" stroke="#0E3B2E" stroke-width="2.4"/><rect x="34" y="34" width="52" height="52" fill="#1B2A4A"/><path d="M60 34v52M34 60h52" stroke="#F5F0E6" stroke-width="7"/><path d="M60 34v52M34 60h52" stroke="#B23A31" stroke-width="3"/></svg>',
+    '<svg viewBox="0 0 120 120"><path d="M60 8l44 26v52L60 112 16 86V34z" fill="none" stroke="#0E3B2E" stroke-width="2.4"/><rect x="36" y="36" width="48" height="48" fill="#B23A31"/><path d="M60 44l4.6 9.4 10.4 1.5-7.5 7.3 1.8 10.3L60 67.6l-9.3 4.9 1.8-10.3-7.5-7.3 10.4-1.5z" fill="#C9A227"/></svg>'
+  ];
+  var back = document.getElementById('bootPartner');
+  if (back) back.innerHTML = partners[Math.floor(Math.random()*partners.length)];
+
+  var done = false;
+  function finish(){
+    if (done) return; done = true;
+    boot.classList.add('is-done');
+    document.body.classList.remove('boot-open');
+    setTimeout(function(){ if (boot.parentNode) boot.parentNode.removeChild(boot); }, 400);
+  }
+  document.addEventListener('click', finish, true);
+  document.addEventListener('keydown', finish, true);
+  setTimeout(finish, 2350);
+  window.addEventListener('load', function(){ setTimeout(finish, 1500); });
+})();
+
+/* ---------- nav menus ---------- */
+(function(){
+  var nav = document.querySelector('.nav');
+  if (!nav) return;
+  var items = [].slice.call(nav.querySelectorAll('.navitem'));
+  var openTimer = null, closeTimer = null, current = null;
+  var touchMode = false;
+
+  function menuOf(item){ return item.querySelector('.navmenu'); }
+  function triggerOf(item){ return item.querySelector('.navlink'); }
+
+  function open(item){
+    if (current && current !== item) close(current, true);
+    var m = menuOf(item), t = triggerOf(item);
+    if (!m || !t) return;
+    m.hidden = false;
+    t.setAttribute('aria-expanded','true');
+    current = item;
+  }
+  function close(item, keepFocus){
+    var m = menuOf(item), t = triggerOf(item);
+    if (!m || !t) return;
+    m.hidden = true;
+    t.setAttribute('aria-expanded','false');
+    if (current === item) current = null;
+    if (!keepFocus) return;
+  }
+  function closeAll(){ items.forEach(function(i){ close(i); }); }
+
+  items.forEach(function(item){
+    var t = triggerOf(item), m = menuOf(item);
+    if (!t || !m) return;
+
+    item.addEventListener('mouseenter', function(){
+      if (touchMode) return;
+      clearTimeout(closeTimer);
+      openTimer = setTimeout(function(){ open(item); }, 110);
+    });
+    item.addEventListener('mouseleave', function(){
+      if (touchMode) return;
+      clearTimeout(openTimer);
+      closeTimer = setTimeout(function(){ close(item); }, 170);
+    });
+    item.addEventListener('focusin', function(){ if (!touchMode) open(item); });
+    item.addEventListener('focusout', function(e){
+      if (!item.contains(e.relatedTarget)) close(item);
+    });
+    t.addEventListener('pointerdown', function(e){ touchMode = (e.pointerType === 'touch'); }, true);
+    t.addEventListener('click', function(e){
+      if (!touchMode) return;            /* mouse and keyboard keep navigating */
+      if (m.hidden){ e.preventDefault(); open(item); }
+      else { close(item); }
+    });
+    t.addEventListener('keydown', function(e){
+      if (e.key === 'ArrowDown' || e.key === 'Down'){
+        e.preventDefault(); open(item);
+        var first = m.querySelector('a'); if (first) first.focus();
+      } else if (e.key === 'Escape'){
+        close(item);
+      }
+    });
+    m.addEventListener('keydown', function(e){
+      var links = [].slice.call(m.querySelectorAll('a'));
+      var i = links.indexOf(document.activeElement);
+      if (e.key === 'ArrowDown' || e.key === 'Down'){ e.preventDefault(); (links[i+1]||links[0]).focus(); }
+      else if (e.key === 'ArrowUp' || e.key === 'Up'){ e.preventDefault(); (links[i-1]||links[links.length-1]).focus(); }
+      else if (e.key === 'Home'){ e.preventDefault(); links[0].focus(); }
+      else if (e.key === 'End'){ e.preventDefault(); links[links.length-1].focus(); }
+      else if (e.key === 'Escape'){ e.preventDefault(); close(item); triggerOf(item).focus(); }
+      else if (e.key === 'Tab' && !e.shiftKey && i === links.length-1){ close(item); }
+    });
+    m.addEventListener('click', function(e){ if (e.target.closest('a')) closeAll(); });
+  });
+
+  var header = document.querySelector('.masthead');
+  if (header){ header.addEventListener('mouseleave', function(){ clearTimeout(openTimer); closeAll(); }); }
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeAll(); });
+  document.addEventListener('click', function(e){ if (!e.target.closest('.navitem')) closeAll(); }, true);
+  window.addEventListener('hashchange', function(){ closeAll(); touchMode = false; });
+  window.addEventListener('resize', function(){ if (window.innerWidth < 1100) closeAll(); });
+})();
+
+/* ---------- reveal, header settle, anchor scroll ---------- */
+(function(){
+  var reduce = false;
+  try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch(e){}
+
+  if (!reduce && 'IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('is-in'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+    function arm(){
+      [].slice.call(document.querySelectorAll('#main section.page .wrap > *')).forEach(function(el){
+        if (el.classList.contains('rv')) return;
+        el.classList.add('rv'); io.observe(el);
+      });
+    }
+    arm();
+    window.addEventListener('hashchange', function(){ setTimeout(arm, 60); });
+  }
+
+  var header = document.querySelector('.masthead');
+  if (header){
+    var onScroll = function(){ header.classList.toggle('is-stuck', window.scrollY > 8); };
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  }
+
+  function jump(){
+    var parts = (location.hash || '').split('#');
+    var id = parts[2];
+    if (!id) return;
+    setTimeout(function(){
+      var el = document.getElementById(id);
+      if (el){ el.scrollIntoView({ block: 'start', behavior: reduce ? 'auto' : 'smooth' }); }
+    }, 320);
+  }
+  window.addEventListener('hashchange', jump);
+  jump();
 })();
 </script>
 
