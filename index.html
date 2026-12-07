@@ -3560,7 +3560,12 @@ const PARTNER_CATS = [
 .boot__skip{ position:absolute; bottom:26px; inset-inline-start:50%; transform:translateX(-50%);
   font:500 .68rem/1 var(--sans, system-ui, sans-serif); letter-spacing:.14em; text-transform:uppercase; color:var(--ink-mute); }
 body.boot-open{ overflow:hidden; }
-@media (prefers-reduced-motion: reduce){ .boot{ display:none !important; } }
+@media (prefers-reduced-motion: reduce){
+  .boot__coin{ animation:none !important; transform:none !important; }
+  .boot__face--back{ display:none !important; }
+  .boot__word{ animation:none !important; opacity:1 !important; }
+  .boot__bar span{ animation:none !important; width:100% !important; }
+}
 
 /* ---------- nav menus ---------- */
 .navitem{ position:relative; display:flex; align-items:center; }
@@ -3610,10 +3615,6 @@ body.boot-open{ overflow:hidden; }
   if (!boot) return;
   var reduce = false;
   try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch(e){}
-  var seen = false;
-  try { seen = sessionStorage.getItem('em_boot') === '1'; } catch(e){}
-  if (reduce || seen){ boot.parentNode.removeChild(boot); return; }
-  try { sessionStorage.setItem('em_boot','1'); } catch(e){}
   document.body.classList.add('boot-open');
 
   var partners = [
@@ -3634,7 +3635,7 @@ body.boot-open{ overflow:hidden; }
   }
   document.addEventListener('click', finish, true);
   document.addEventListener('keydown', finish, true);
-  setTimeout(finish, 2350);
+  setTimeout(finish, reduce ? 1700 : 2350);
 })();
 
 /* ---------- nav menus ---------- */
